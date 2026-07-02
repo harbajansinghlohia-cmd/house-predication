@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Prediction</title>
+</head>
+<body>
+
+    <h2>House Price Prediction</h2>
+
+    <form method="POST">
+
+        <label>Area:</label><br>
+        <input type="number" name="area" required><br><br>
+
+        <label>Bedrooms:</label><br>
+        <input type="number" name="bedrooms" required><br><br>
+
+        <label>Bathrooms:</label><br>
+        <input type="number" name="bathrooms" required><br><br>
+
+        <button type="submit">Predict Price</button>
+
+    </form>
+
+    {% if price %}
+        <h3>Estimated Price: ₹ {{ price }}</h3>
+    {% endif %}
+
+</body>
+</html>
